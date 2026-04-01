@@ -1,90 +1,88 @@
 # Taxonomy
 
-An open source application built using the new router, server components and everything new in Next.js 13.
+一个使用新路由、服务端组件以及 Next.js 13 中所有新特性构建的开源应用。
 
-> **Warning**
-> This app is a work in progress. I'm building this in public. You can follow the progress on Twitter [@shadcn](https://twitter.com/shadcn).
-> See the roadmap below.
+> 请参阅下方的路线图。
 
-## About this project
+## 关于本项目
 
-This project as an experiment to see how a modern app (with features like authentication, subscriptions, API routes, static pages for docs ...etc) would work in Next.js 13 and server components.
+此项目是一个实验，旨在了解现代应用（具有身份验证、订阅、API 路由、文档静态页面等功能）在 Next.js 13 和服务端组件中如何运作。
 
-**This is not a starter template.**
+**这不是一个启动模板。**
 
-A few people have asked me to turn this into a starter. I think we could do that once the new features are out of beta.
+有一些人要求我将其转换为启动模板。我认为一旦新功能脱离测试版，我们可以这样做。
 
-## Note on Performance
+## 性能说明
 
-> **Warning**
-> This app is using the unstable releases for Next.js 13 and React 18. The new router and app dir is still in beta and not production-ready.
-> **Expect some performance hits when testing the dashboard**.
-> If you see something broken, you can ping me [@shadcn](https://twitter.com/shadcn).
+> **警告**
+> 此应用使用的是 Next.js 13 和 React 18 的不稳定版本。新的路由器和 app 目录仍处于测试阶段，尚未准备好用于生产环境。
+> **测试仪表板时预计会有一些性能下降**。
+> 如果你发现有问题，可以在 [@shadcn](https://twitter.com/shadcn) 上联系我。
 
-## Features
+## 功能特性
 
-- New `/app` dir,
-- Routing, Layouts, Nested Layouts and Layout Groups
-- Data Fetching, Caching and Mutation
-- Loading UI
-- Route handlers
-- Metadata files
-- Server and Client Components
-- API Routes and Middlewares
-- Authentication using **NextAuth.js**
-- ORM using **Prisma**
-- Database on **PlanetScale**
-- UI Components built using **Radix UI**
-- Documentation and blog using **MDX** and **Contentlayer**
-- Subscriptions using **Stripe**
-- Styled using **Tailwind CSS**
-- Validations using **Zod**
-- Written in **TypeScript**
+- 新的 `/app` 目录
+- 路由、布局、嵌套布局和布局组
+- 数据获取、缓存和变更
+- 加载 UI
+- 路由处理器
+- 元数据文件
+- 服务端和客户端组件
+- API 路由和中间件
+- 使用 **NextAuth.js** 进行身份验证
+- 使用 **Prisma** 作为 ORM
+- 数据库使用 **PlanetScale**
+- 使用 **Radix UI** 构建 UI 组件
+- 使用 **MDX** 和 **Contentlayer** 编写文档和博客
+- 使用 **Stripe** 处理订阅
+- 使用 **Tailwind CSS** 进行样式设计
+- 使用 **Zod** 进行验证
+- 使用 **TypeScript** 编写
 
-## Roadmap
+## 路线图
 
-- [x] ~Add MDX support for basic pages~
-- [x] ~Build marketing pages~
-- [x] ~Subscriptions using Stripe~
-- [x] ~Responsive styles~
-- [x] ~Add OG image for blog using @vercel/og~
-- [x] Dark mode
+- [x] ~为基础页面添加 MDX 支持~
+- [x] ~构建营销页面~
+- [x] ~使用 Stripe 实现订阅~
+- [x] ~响应式样式~
+- [x] ~使用 @vercel/og 为博客添加 OG 图片~
+- [x] 深色模式
 
-## Known Issues
+## 已知问题
 
-A list of things not working right now:
+当前无法正常工作的列表：
 
-1. ~GitHub authentication (use email)~
+1. ~GitHub 身份验证（请使用邮箱）~
 2. ~[Prisma: Error: ENOENT: no such file or directory, open '/var/task/.next/server/chunks/schema.prisma'](https://github.com/prisma/prisma/issues/16117)~
 3. ~[Next.js 13: Client side navigation does not update head](https://github.com/vercel/next.js/issues/42414)~
 4. [Cannot use opengraph-image.tsx inside catch-all routes](https://github.com/vercel/next.js/issues/48162)
 
-## Why not tRPC, Turborepo or X?
+## 为什么不使用 tRPC、Turborepo 或其他技术？
 
-I might add this later. For now, I want to see how far we can get using Next.js only.
+我可能会在以后添加这些。目前，我想看看仅使用 Next.js 能做到什么程度。
 
-If you have some suggestions, feel free to create an issue.
+如果你有一些建议，欢迎创建 issue。
 
-## Running Locally
+## 本地运行
 
-1. Install dependencies using pnpm:
+1. 使用 pnpm 安装依赖：
 
 ```sh
 pnpm install
 ```
 
-2. Copy `.env.example` to `.env.local` and update the variables.
+2. 复制 `.env.example` 到 `.env.local` 并更新变量：
 
 ```sh
 cp .env.example .env.local
 ```
 
-3. Start the development server:
+3. 启动开发服务器：
 
 ```sh
 pnpm dev
 ```
 
-## License
+## 许可证
 
-Licensed under the [MIT license](https://github.com/shadcn/taxonomy/blob/main/LICENSE.md).
+根据 [MIT 许可证](https://github.com/shadcn/taxonomy/blob/main/LICENSE.md)授权。
